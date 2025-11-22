@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <meta
+      name="description"
+      content="Registration Form"
+    />
+    <!-- Konfigurasi Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Poppins", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+            colors: {
+              alana: {
+                pink: "#e789a9",
+                softpink: "#d8a0b3",
+                beige: "#f2dbbc",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+     <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"/>
+</head>
+<body class="min-h-screen bg-gray-100 flex items-center justify-center p-4">
+    <div class="w-full max-w-lg bg-white shadow-xl rounded-lg overflow-hidden">
+        <div class="text-center text-alana-pink">
+            <h2 class="text-xl font-semibold pt-5">Register for a Workshop</h2>
+            <p class="text-xs text-gray-500 px-10 pb-5">Fill out the form below to secure your spot in one of our amazing workshops. Limited seats available!</p>
+        </div>
+        <div class="bg-gradient-to-r from-pink-600 to-alana-pink text-white p-6">
+            <h3 class="text-3xl font-bold">Workshop Registration</h3>
+            <p class="text-sm opacity-90 mt-1">Join our creative community today!</p>
+        </div>
+        <form id="registrationForm" method="POST" class="p-6 space-y-5">
+            <div>
+                <label for="fullName" class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Yasmin Ulfah" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-base transition duration-150 ease-in-out" required>
+            </div>
+            <div>
+                <label for="selectedWorkshop" class="block text-sm font-medium text-gray-700 mb-1">Select Workshop *</label>
+                <select id="selectedWorkshop" name="selectedWorkshop" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-base transition duration-150 ease-in-out appearance-none bg-white" required>
+                    <option value="" disabled selected>Choose a workshop</option>
+                    <option value="Pottery">Totebag Painting</option>
+                    <option value="Watercolor">Basic Jewelery Making</option>
+                    <option value="Flower">Flower Arrangements</option>
+                    <option value="Cake">Cupcake Decoration</option>
+                </select>
+            </div>
+            <div class="pt-2">
+                <button type="submit" class="w-full py-3 px-4 rounded-md text-white font-semibold text-lg bg-gradient-to-r from-pink-600 to-alana-pink hover:from-pink-700 hover:to-alana-pink transition duration-150 ease-in-out">Complete Registration</button>
+            </div>
+            <p class="text-center text-xs text-gray-500 pt-1">By registering, you agree to our terms and conditions.</p>
+        </form>
+    </div>
+    </body>
+</html>

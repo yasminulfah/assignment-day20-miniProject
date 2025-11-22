@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Day 20 - Yasmin</title>
+    <meta
+      name="description"
+      content="Landing Page Jemari Alana"
+    />
+    <!-- Konfigurasi Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Poppins", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+            colors: {
+              alana: {
+                pink: "#e789a9",
+                softpink: "#d8a0b3",
+                beige: "#f2dbbc",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"/>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-white">
+    <!-- Header Section -->
+    <header class="flex flex-row max-sm:flex-col justify-between items-center py-2 max-sm:py-5 px-5 bg-white text-alana-pink max-sm:gap-5 fixed top-0 w-full z-50 shadow-md">
+        <div>
+            <div>
+                <img src="" alt="">
+            </div>
+            <span class="text-xl font-semibold">Jemari Alana</span>
+        </div>
+        <nav class="flex flex-row gap-10">
+            <a class="hover:font-bold cursor-pointer" href="index.html">Home</a>
+            <a class="hover:font-bold cursor-pointer" href="#contact">Contact</a>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="flex flex-col justify-center items-center text-center bg-alana-pink text-white pt-20 gap-10">
+        <div class="bg-white/20 backdrop-blur-sm py-2 px-4 rounded-full">
+            <h1>Creative Workshop & Events</h1>
+        </div>
+        <div class="font-semibold max-sm:font-bold leading-8 pt-10">
+            <p class="text-5xl max-sm:text-3xl">Unleash Your Creativity with Our Amazing Workshop!</p>
+            <p class="text-3xl max-sm:text-xl pt-10">"Art is Never Talk About Basic"</p>
+        </div>
+        <div class="flex flex-row max-sm:flex-col justify-center items-center gap-10 max-sm:gap-5 pt-10 pb-5">
+            <a href="regist.html" class="border border-white py-1 px-4 rounded-lg shadow-xl hover:bg-white hover:text-alana-pink hover:font-bold active:translate-y-1 cursor-pointer">Take Your Seat Now!</a>
+            <a href="#gallery" class="inline-block border border-white py-1 px-4 rounded-lg shadow-xl hover:bg-white hover:text-alana-pink hover:font-bold active:translate-y-1 cursor-pointer">View Our Gallery</a>
+        </div>
+        <div class="flex flex-row justify-center items-center gap-40 max-sm:gap-5 py-10">
+            <div class="flex flex-col justify-center items-center text-center">
+                <div class="flex flex-col justify-center items-center text-center bg-white/20 backdrop-blur-sm w-10 h-10 rounded-full">
+                    <i class="fa-solid fa-paint-brush"></i>
+                </div>
+                <p class="pt-2">50+ Workshops</p>
+            </div>
+            <div class="flex flex-col justify-center items-center text-center">
+                <div class="flex flex-col justify-center items-center text-center bg-white/20 backdrop-blur-sm w-10 h-10 rounded-full">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <p class="pt-2">1000+ Participants</p>
+            </div>
+            <div class="flex flex-col justify-center items-center text-center">
+                <div class="flex flex-col justify-center items-center text-center bg-white/20 backdrop-blur-sm w-10 h-10 rounded-full">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+                <p class="pt-2">3+ Categories</p>
+            </div>
+        </div>
+    </section>
+    <main class="bg-white text-alana-pink">
+         <!-- Gallery -->
+        <section class="flex flex-col justify-center items-center text-center">
+            <h2 id="gallery" class="text-2xl font-bold p-10">Workshop Gallery</h2>
+            <p class="text-lg font-semibold px-10">Explore the creativity and joy from our past workshops. See! What amazing things you could be creating!</p>
+            <div class="flex flex-row m-20 gap-10">
+                <div class="w-1/3 flex flex-col justify-end transition duration-300 ease-in-out transform hover:-translate-y-2 shadow-xl hover:shadow-2xl relative rounded-xl overflow-hidden cursor-pointer">
+                    <img src="pic1.jpg" class="w-full h-full object-cover block">
+                    <div class="absolute bottom-0 left-0 w-full px-2 py-2">
+                        <div class="flex flex-col items-start">
+                            <button class="font-semibold bg-alana-beige rounded-full p-2 w-fit hover:font-bold active:translate-y-1 cursor-pointer">2D Arts</button>
+                            <h3 class="text-white m-0">Painting</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-1/3 flex flex-col justify-end transition duration-300 ease-in-out transform hover:-translate-y-2 shadow-xl hover:shadow-2xl cursor-pointer relative rounded-xl overflow-hidden">
+                    <img src="pic2.jpg" class="w-full h-full object-cover block">
+                    <div class="absolute bottom-0 left-0 w-full px-2 py-2">
+                        <div class="flex flex-col items-start">
+                            <button class="font-semibold bg-alana-beige rounded-full p-2 w-fit hover:font-bold active:translate-y-1 cursor-pointer">3D Art</button>
+                            <h3 class="text-white m-0">Basic Jewelry Making</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-1/3 flex flex-col justify-end transition duration-300 ease-in-out transform hover:-translate-y-2 shadow-xl hover:shadow-2xl cursor-pointer relative rounded-xl overflow-hidden">
+                    <img src="pic3.jpg" class="w-full h-full object-cover block">
+                    <div class="absolute bottom-0 left-0 w-full px-2 py-2">
+                        <div class="flex flex-col items-start">
+                            <button class="font-semibold bg-alana-beige rounded-full p-2 w-fit hover:font-bold active:translate-y-1 cursor-pointer">3D Arts</button>
+                            <h3 class="text-white mb-0">Flower Arrangements</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="flex flex-col bg-alana-pink text-white">
+        <div class="flex flex-row m-20 gap-10">
+            <div class="w-1/3 flex flex-col pr-10">
+                <span class="text-xl font-bold">Jemari Alana</span>
+                <p>Inspiring creativity and fostering community through hands-on workshopa and events.</p>
+            </div>
+            <div class="w-1/3 flex flex-col">
+                <span class="text-lg font-bold">Quick Links</span>
+                <a href="index.html" class="hover:font-semibold">Home</a>
+                <a href="#gallery" class="hover:font-semibold">Gallery</a>
+            </div>
+            <div class="w-1/3 flex flex-col">
+                <span id="contact" class="text-lg font-bold">Contact</span>
+                <a href="mailto:info@jemarialana.com" class="hover:font-semibold">info@jemarialana.com</a>
+                <a href="https://wa.me/6281299025517?text=Hello,%20I%20would%20like%20to%20join%20the%20workshop!" class="hover:font-semibold">+62 812 9902 5517</a>
+                <p>Jl. Penatusan No.17, Purwokerto</p>
+            </div>
+        </div>
+        <hr class="border-t border-pink-100"/>
+        <div class="text-white p-5 text-center">
+            <p>&copy; 2025 Jemari Alana. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
